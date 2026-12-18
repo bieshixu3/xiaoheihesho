@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bieshixu3.github.io/xiaoheihesho/sitemap.xml
